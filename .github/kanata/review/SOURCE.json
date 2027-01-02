@@ -1,17 +1,17 @@
 {
   "format_version": 1,
   "generated_files": {
-    ".github/kanata/review/SOURCES.md": "3bac23b9510473feecff54b08705e622733039cf9655bb413690b840ad0fd2e5",
+    ".github/kanata/review/SOURCES.md": "183a4623d68d93347f33148841b759204161764c0e13229debbe1ed95dcffc1f",
     ".github/kanata/review/rules/coding.md": "132c7fe3dcc6f98b3f7d71b1c30f685892b23483d9c2d33eb98ab76921eeef27",
-    ".github/kanata/review/rules/common.md": "0081b1c50133db71d1c255f50ba38288e792be4689d85e042d289b248deb3d87",
-    ".github/kanata/review/rules/communication.md": "9835d4fb1eb46ab18501ef57f0968fbe71a6cf49401185971ab2e4ebda27a802",
+    ".github/kanata/review/rules/common.md": "9330e3054e86d3e5977400333295af1d1e6965ce23a48401abffd8e7acc8d8d7",
+    ".github/kanata/review/rules/communication.md": "908f66d4dc295b748d669aee97d0c78bf3e1e1164d9756b3e762f30e4371825c",
     ".github/kanata/review/rules/kanata.md": "bf1c8383d90e8f0ea300fe4f58f1c891512a8f5ab70032305ee1a3191c49f3ba",
     ".github/kanata/review/rules/review.md": "a88cc4e3b6c39a26852e918bec9a5b6cc99d470e0cd8db5275c11a2a1725d299",
     ".github/kanata/review/rules/testing.md": "f30b658145f9d08eb857963f6764929389f946fbf27f23c4e0a9398593925973",
     "AGENTS.md": "7d46ed09d2f7a313220be28d9f68ebdc6084acd45e6ce45df18737a0b081c6de"
   },
   "generator_sha256": "8222c65cf2d7871efe1e53aa57c63172c65e3c981af845c981c64faf0da5567d",
-  "source_commit": "25835908e4cf4343a3535577e7ff3dc48e2fbb98",
+  "source_commit": "134ca0f572dbda5e14567ddb0ff3eae7462ff310",
   "source_files": {
     "SOURCES.md": {
       "sections": null,
@@ -27,7 +27,7 @@
         "既存の変更を守る",
         "コマンドや実機を扱うとき"
       ],
-      "sha256": "978ae4dedf8cc38df3517b2f7fe11609534ae7de89d773c00c5dc12bd54e6170"
+      "sha256": "091578c5b4beca96a486c326bbe3b8f3ef05eeeefc2ff42ee922f9bebe605868"
     },
     "rules/communication.md": {
       "sections": [
@@ -55,7 +55,7 @@
         "CIとローカルの使い分け",
         "ビルド・テストと結果の記録"
       ],
-      "sha256": "0f6dcb387299e7ad29409e3679b0e44c8e1e5477a06eb5bf63801ea1fefd917c"
+      "sha256": "5cefafd594d488cefc65f2dddedc37e9c3657af15dc67799edb8c93c77dc242a"
     }
   },
   "source_repository": "https://github.com/YumaMatsumura/kanata_workflow"
